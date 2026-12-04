@@ -1,0 +1,13 @@
+{
+  "name": "cinelingo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CineLingo - learn English through movies and series (PED 379 Midterm 2)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "json-server": "0.17.4"
+  }
+}
