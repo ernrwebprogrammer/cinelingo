@@ -1,0 +1,64 @@
+<!--
+Student Names: Ernar Usnatdinov, Zhieney Anuar, Nur Dossymbek
+Student IDs: 240116088, 240116081, 240116067
+Course: PED 379 — Web Programming
+Section: 02-P
+Assignment: Midterm 2 Project
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CineLingo helps students learn English by watching movies and series: find a title, see its language level and learn useful words.">
+  <title>CineLingo - Learn English with Movies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="CineLingo home">
+        <svg class="brand-mark" viewBox="0 0 28 28" width="24" height="24" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="24" height="24" rx="7" fill="currentColor"/>
+          <path d="M11.2 9.4v9.2l7.6-4.6z" fill="var(--brand-glyph)"/>
+        </svg>
+        <span class="brand-name">CineLingo</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#/" data-nav="home" aria-current="page">Discover</a></li>
+          <li>
+            <a href="#/library" data-nav="library">
+              <span>My library</span>
+              <span id="nav-count" class="nav-count" hidden>0</span>
+            </a>
+          </li>
+          <li><a href="#/plan" data-nav="plan">Study plan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page" tabindex="-1">
+    <div id="app"></div>
+    <noscript><p class="noscript">CineLingo needs JavaScript to work. Please enable it in your browser.</p></noscript>
+  </main>
+
+  <footer class="foot">
+    <div class="container">
+      <p>Film data from <a href="https://www.omdbapi.com/" target="_blank" rel="noopener">OMDb</a> · Word definitions from the <a href="https://dictionaryapi.dev/" target="_blank" rel="noopener">Free Dictionary API</a> · PED 379 Midterm 2 project</p>
+    </div>
+  </footer>
+
+  <!-- React and htm are stored locally in assets/vendor, so no build step and no internet are needed to run them -->
+  <script src="assets/vendor/react.production.min.js"></script>
+  <script src="assets/vendor/react-dom.production.min.js"></script>
+  <script src="assets/vendor/htm.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
