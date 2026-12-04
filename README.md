@@ -2,8 +2,8 @@
 
 **Course:** PED 379 — Web Programming · **Assignment:** Midterm 2 Project · **Section:** 02-P  
 **Group Members:** Ernar Usnatdinov (240116088), Zhieney Anuar (240116081), Nur Dossymbek (240116067)  
-**GitHub Repository:** *(add public repo URL before submission)*  
-**Canva Design Reference:** *(add Canva link or exported image reference before submission)*
+**GitHub Repository:** *github.com/ernrwebprogrammer/cinelingo*  
+**Canva Design Reference:** *https://www.canva.com/d/UIx3uqNWpyVEQ4o)*
 
 ## 1. Concept
 
