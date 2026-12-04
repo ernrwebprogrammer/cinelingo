@@ -6,16 +6,6 @@ Section: 02-P
 Assignment: Midterm 2 Project
 */
 
-/* ==========================================================================
-   CineLingo — Apple-inspired Design System (Direction C)
-   Pure neo-grotesk optical typography (Inter / SF Pro), dark cinema hero
-   dissolving seamlessly into warm Apple light (#F7F6F3) across a 320px
-   gradient bridged by an interactive macOS preview window, translucent
-   adaptive navigation chrome, tactile pointer-down press feedback, and
-   full reduced-motion / reduced-transparency / high-contrast support.
-   ========================================================================== */
-
-/* ---------- Design tokens ---------- */
 :root {
   /* Apple-light warm studio surfaces */
   --bg: #F7F6F3;
